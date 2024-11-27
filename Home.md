@@ -1,9 +1,13 @@
 # WalletWise
 > This is a requirement for NCSU's CSC510 Software Engineering Course project 3 for Group 54.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![DOI](https://zenodo.org/badge/889770215.svg)](https://doi.org/10.5281/zenodo.14027332) ![GitHub open issues](https://img.shields.io/github/issues-raw/Shravsssss/WalletWise) ![GitHub closed issues](https://img.shields.io/github/issues-closed/Shravsssss/WalletWise) [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/downloads/release/python-3120/) [![codecov](https://img.shields.io/badge/codecov-83%25-brightgreen.svg)](https://codecov.io/gh/Shravsssss/WalletWise) [![Build repo](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/Shravsssss/WalletWise/actions) [![Python Style Checker](https://img.shields.io/badge/style%20checker-passing-brightgreen.svg)](https://github.com/Shravsssss/WalletWise/actions) [![Lint Python](https://img.shields.io/badge/lint-passing-brightgreen.svg)](https://github.com/Shravsssss/WalletWise/actions) [![CodeQL](https://img.shields.io/badge/CodeQL-passing-brightgreen.svg)](https://github.com/Shravsssss/WalletWise/security/code-scanning) [![Run Tests On Push](https://img.shields.io/badge/tests-passing-brightgreen.svg)](https://github.com/Shravsssss/WalletWise/actions) [![Code Style](https://img.shields.io/badge/code%20style-pep8-orange.svg)]() ![Repo Size](https://img.shields.io/badge/repo%20size-41.3%20MB-blue.svg)  
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![DOI](https://zenodo.org/badge/889770215.svg)](https://doi.org/10.5281/zenodo.14027332) ![GitHub open issues](https://img.shields.io/github/issues-raw/Shravsssss/WalletWise) ![GitHub closed issues](https://img.shields.io/github/issues-closed/Shravsssss/WalletWise) [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/downloads/release/python-3120/) [![codecov](https://img.shields.io/badge/codecov-83%25-brightgreen.svg)](https://codecov.io/gh/Shravsssss/WalletWise) [![Build repo](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/Shravsssss/WalletWise/actions) [![Python Style Checker](https://img.shields.io/badge/style%20checker-passing-brightgreen.svg)](https://github.com/Shravsssss/WalletWise/actions) [![Lint Python](https://img.shields.io/badge/lint-passing-brightgreen.svg)](https://github.com/Shravsssss/WalletWise/actions) [![CodeQL](https://img.shields.io/badge/CodeQL-passing-brightgreen.svg)](https://github.com/Shravsssss/WalletWise/security/code-scanning) [![Run Tests On Push](https://img.shields.io/badge/tests-passing-brightgreen.svg)](https://github.com/Shravsssss/WalletWise/actions) [![Code Style](https://img.shields.io/badge/code%20style-pep8-orange.svg)]() ![Repo Size](https://img.shields.io/badge/repo%20size-41.3%20MB-blue.svg) [![Autopep8](https://img.shields.io/badge/code%20style-autopep8-brightgreen)](https://pypi.org/project/autopep8/)
 
 <hr>
+
+## Tired of juggling receipts? Let WalletWise do the heavy lifting!
+
+Keep your finances in check with ease—track, budget, and save, all through Telegram. Say goodbye to complicated apps and hello to smart spending! 💰📊"
 
 # <b>Table of Contents</b>
 
@@ -12,6 +16,7 @@
 - [Motivation](#Motivation)
 - [Features](#Features)
 - [Functionalities](#Functionalities)
+- [Future Enhancements and Milestones](#Future-Enhancements-and-Milestones)
 - [Previous Version](#Previous-Version)
 - [Updated Version](#Updated-Version)
 - [Getting Started](#Getting-Started)
@@ -127,6 +132,23 @@ The /currencyConvert command provides real-time currency conversion rates, enabl
 These functionalities make WalletWise a comprehensive, intuitive, and efficient financial management tool, catering to diverse user needs.
 
 
+## Future Enhancements and Milestones
+
+### Expanding the budget allocation and tracking to multiple currencies. 
+Integrate a currency exchange API, update the database schema, and implement currency conversion with a user-friendly interface for multi-currency support.
+
+### Detailed transaction search and filtering by date, category, or amount.
+Build a flexible filtering system with support for date, category, and amount, along with natural language input and paginated results.
+
+### A cryptocurrency portfolio management for crypto tracking, including growth analysis.
+Add real-time crypto tracking with portfolio analysis, notifications for price changes, and visualizations for growth and composition.
+
+### Spending challenges with a group or other users for limiting spending in certain categories, promoting healthy spending habits.
+Enable group spending challenges with leaderboards, notifications, and shared goals to promote healthy financial habits.
+
+### Automated expense categorization using machine learning algorithms based on description or amount patterns.
+Train a machine learning model for automatic transaction categorization and refine it through user feedback.
+
 ---
 
 ## Previous version
@@ -136,7 +158,7 @@ https://drive.google.com/drive/folders/1UH4dTulGGdwuYMUsUZozWx3M2cx7KV-c?usp=dri
 ## Updated version
 
 OUR NEW VIDEO GOES HERE:
-add here
+https://youtu.be/qaJs3BeX2Kk
 
 
 
@@ -309,14 +331,14 @@ send message to the bot named `tushar_wallet_bot` and start managing your expans
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-[License Guidelines](https://github.com/firasat/walletwise/blob/main/LICENSE)
+[License Guidelines](https://github.com/Shravsssss/WalletWise/blob/main/LICENSE)
 
 ---
 
 
 ## Contribute
 
-Please have a look at the [guidelines](https://github.com/firasat/walletwise/blob/main/CONTRIBUTING.md) before contributing.
+Please have a look at the [guidelines](https://github.com/Shravsssss/WalletWise/blob/main/CONTRIBUTING.md) before contributing.
 
 ---
 
